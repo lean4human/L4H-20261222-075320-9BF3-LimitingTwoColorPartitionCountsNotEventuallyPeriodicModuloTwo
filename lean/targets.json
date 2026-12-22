@@ -9,5 +9,34 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-075320-9BF3-LimitingTwoColorPartitionCountsNotEventuallyPeriodicModuloTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e2efd72613d918948faa641b09d0908125f484da60cd51a80ff007c1095be2fc",
+      "source": {
+        "revision": "6d40f8521a710096e4310ac4fe1ef0cfb450699c",
+        "path": "README.md",
+        "sha256": "daaa30fe31991ce6840604e57dd4da544777171addcd13cda88414d380e9da6b",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 3, second and third sentences",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui prove this in Corollary 3 of the selected edition: the limit series is congruent modulo two to the partial theta series of equation 1.9, whose nonzero coefficients have unbounded gaps by Theorem 5. The comparison uses their stabilization Lemma 6 and the representation of K. Banerjee, K. Bringmann and W. J. Keith recalled in equations 1.5 to 1.8. The authors introduced the limit series in Section 10 of version 2 of arXiv 2410.14190."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$, the limit as $k\\to\\infty$ of the two-color partition series $C_k(q)$. The sequence $c(n)$ is not eventually periodic modulo $2$: there are no integers $T\\ge1$ and $N_0\\ge0$ such that $c(n+T)\\equiv c(n)\\pmod 2$ for all $n\\ge N_0$.",
+          "title": "The limiting two-color partition counts are not eventually periodic modulo two",
+          "value": "The statement shows that the parity of the limiting two-color partition counts never settles into a repeating pattern, in contrast with the congruences that hold along arithmetic progressions."
+        },
+        "zh": {
+          "statement": "设 $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$，即双色划分级数 $C_k(q)$ 当 $k\\to\\infty$ 时的极限。序列 $c(n)$ 模 $2$ 不是最终周期的：不存在整数 $T\\ge1$ 与 $N_0\\ge0$，使得对所有 $n\\ge N_0$ 都有 $c(n+T)\\equiv c(n)\\pmod 2$。",
+          "title": "极限双色划分计数模二不是最终周期的",
+          "value": "该命题表明极限双色划分计数的奇偶性永远不会进入重复模式，这与沿等差数列成立的同余形成对照。"
+        }
+      }
+    }
+  }
 }
