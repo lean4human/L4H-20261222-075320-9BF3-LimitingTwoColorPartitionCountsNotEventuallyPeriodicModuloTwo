@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e2efd72613d918948faa641b09d0908125f484da60cd51a80ff007c1095be2fc",
-      "source": {
-        "revision": "6d40f8521a710096e4310ac4fe1ef0cfb450699c",
-        "path": "README.md",
-        "sha256": "daaa30fe31991ce6840604e57dd4da544777171addcd13cda88414d380e9da6b",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Page 12, Section 6, Remark 3, second and third sentences",
-        "prior_credit": "George E. Andrews and Mohamed El Bachraoui prove this in Corollary 3 of the selected edition: the limit series is congruent modulo two to the partial theta series of equation 1.9, whose nonzero coefficients have unbounded gaps by Theorem 5. The comparison uses their stabilization Lemma 6 and the representation of K. Banerjee, K. Bringmann and W. J. Keith recalled in equations 1.5 to 1.8. The authors introduced the limit series in Section 10 of version 2 of arXiv 2410.14190."
-      },
       "reading": {
         "en": {
           "statement": "Let $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$, the limit as $k\\to\\infty$ of the two-color partition series $C_k(q)$. The sequence $c(n)$ is not eventually periodic modulo $2$: there are no integers $T\\ge1$ and $N_0\\ge0$ such that $c(n+T)\\equiv c(n)\\pmod 2$ for all $n\\ge N_0$.",
@@ -36,7 +23,44 @@
           "title": "极限双色划分计数模二不是最终周期的",
           "value": "该命题表明极限双色划分计数的奇偶性永远不会进入重复模式，这与沿等差数列成立的同余形成对照。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The claim concerns the modulus two only. Every period of at least one and every starting index are ruled out.",
+        "correspondence": {
+          "conclusion": "The coefficients of the limit series are not eventually periodic modulo two.",
+          "correspondence": "cCoeff N equals the coefficient of degree N of the infinite product formula, since every omitted factor has degree above N and a summand of index n starts at degree two n plus one. EventuallyPeriodicMod matches the definition of eventual periodicity in the edition, and its negation for the modulus two is the nonperiodicity of Corollary 3.",
+          "definitions": "plusPoch a n and minusPoch a n are the finite products of the factors one plus, respectively one minus, a power of q, with exponents starting at a and increasing by two. invOne inverts a series whose coefficient of degree zero is one. cTerm N n is the summand of index n of the limit series, keeping the factors with index at most N, and cCoeff N sums the coefficients of degree N of these summands for n up to N. EventuallyPeriodicMod a m holds when some period of at least one and some starting index make every later term congruent modulo m to the term one period later.",
+          "hypotheses": "No hypotheses.",
+          "reviewer": "site-review-WclpB3ca2KhkJA6iE7NMC1Lvn8gu_5KjtodW6ydgZpw",
+          "scope": "The modulus two.",
+          "source_statement": "Page 12, Section 6, Remark 3, second and third sentences: Corollary 3 shows that the sequence c(n) is not eventually periodic modulo 2."
+        },
+        "dependencies": "Mathlib with file-scope definitions of finite q-Pochhammer products, the inverse of a power series whose coefficient of degree zero is one, Ramanujan's mock theta function omega, the limit series C of the two-color partition series, the signed series with a parameter, the least common multiple of the first odd numbers and eventual periodicity modulo an integer.",
+        "domains": "Coefficients are integers indexed by natural numbers, and congruences are taken in the integers.",
+        "evidence": {
+          "audit_sha256": "e4700b4ccc66198c4fdb0eb096e7494e44c4bc0975400b9e44d13f589bf1342b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "98def37425e33b4d193d5a022be2e39e85d8a339c0d20e6024e266a894aa44e9"
+        },
+        "nonvacuity": "The statement has no hypotheses and asserts the absence of any eventual period modulo two.",
+        "preparer": "site-publication-6d40f8521a710096e4310ac4fe1ef0cfb450699c",
+        "reviewer": "site-review-WclpB3ca2KhkJA6iE7NMC1Lvn8gu_5KjtodW6ydgZpw",
+        "source_sha256": "daaa30fe31991ce6840604e57dd4da544777171addcd13cda88414d380e9da6b",
+        "target_digest": "e2efd72613d918948faa641b09d0908125f484da60cd51a80ff007c1095be2fc"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 3, second and third sentences",
+        "path": "README.md",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui prove this in Corollary 3 of the selected edition: the limit series is congruent modulo two to the partial theta series of equation 1.9, whose nonzero coefficients have unbounded gaps by Theorem 5. The comparison uses their stabilization Lemma 6 and the representation of K. Banerjee, K. Bringmann and W. J. Keith recalled in equations 1.5 to 1.8. The authors introduced the limit series in Section 10 of version 2 of arXiv 2410.14190.",
+        "revision": "6d40f8521a710096e4310ac4fe1ef0cfb450699c",
+        "sha256": "daaa30fe31991ce6840604e57dd4da544777171addcd13cda88414d380e9da6b"
+      },
+      "state": "ready",
+      "target_digest": "e2efd72613d918948faa641b09d0908125f484da60cd51a80ff007c1095be2fc"
     }
   }
 }
